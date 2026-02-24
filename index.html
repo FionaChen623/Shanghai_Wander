@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>上海景点地图</title>
+
+<!-- Gmap JS SDK -->
+<script src="https://webapi.amap.com/maps?v=2.0&key=a3a156e36cd059689c07f14cf8b0be96"></script>
+
+<!-- ✅ CSS（注意相对路径） -->
+<link rel="stylesheet" href="./src/frontend/css/style.css">
+</head>
+
+<body>
+
+<div id="mapContainer"></div>
+
+    
+
+<!-- 搜索浮窗 -->
+<div id="search-box">
+    <input type="text" id="search-input" placeholder="🔍 搜索景点名称 / Searching..." />
+    <button id="search-clear">✖</button>
+</div>
+
+<!-- 分类浮窗 -->
+<div id="legend">
+    <div id="legend-header">
+        <span>景点分类</span>
+        <span id="legend-toggle">▾</span>
+    </div>
+    <div id="legend-content"></div>
+</div>
+
+
+
+<!-- ✅ JS（放在 body 最后） -->
+<script src="./src/frontend/js/main.js"></script>
+</body>
+</html>
